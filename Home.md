@@ -3,3 +3,4 @@ Welcome to the Basic_Onshape_CAD wiki!
 
 
 ## The Assembly
+![](Screen Shot 2020-10-03 at 12.53.32 AM.png)
